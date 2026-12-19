@@ -1,6 +1,6 @@
 # CS50 Wiki
 
-🔗 Live Demo: https://wiki-production-5c77.up.railway.app/
+🔗 Live Demo: https://IMA.pythonanywhere.com/
 
 CS50 Wiki is a Wikipedia-like web application built using Django as part of Harvard’s CS50 Web Programming with Python and JavaScript course (Project 1).
 
@@ -79,13 +79,11 @@ http://127.0.0.1:8000
 
 Live application:
 
-👉 [https://wiki-production-5c77.up.railway.app/](https://wiki-production-5c77.up.railway.app/)
+👉 [https://IMA.pythonanywhere.com/](https://IMA.pythonanywhere.com/)
 
 Hosted using:
 
-* Railway
-* Gunicorn
-* WhiteNoise
+* PythonAnywhere
 
 ---
 
